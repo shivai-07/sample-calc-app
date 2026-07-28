@@ -14,5 +14,9 @@ public class Calculation
     {
         return a*b;
     }
+    public double div(double a, double b)
+    {
+        return b>0?a/b:0;
+    }
 }
 

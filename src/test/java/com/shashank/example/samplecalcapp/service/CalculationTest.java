@@ -31,4 +31,10 @@ public class CalculationTest
         Assertions.assertEquals(10, calc.mul(5, 5));
     }
 
+    @Test
+    public void testDiv(){
+        Assertions.assertNotNull(calc,"calculation object is null");
+        Assertions.assertEquals(10, calc.div(5, 5));
+}
+
 }
